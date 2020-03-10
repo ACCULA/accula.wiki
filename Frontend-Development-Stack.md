@@ -73,7 +73,7 @@ The obvious choice in favor of a typed language - __TypeScript__.
 
 ### [Yarn](https://yarnpkg.com/)
 * Newer than npm
-* Fixes a lot of issues of npm
+* Fixes a lot of npm's issues
 * Easier to use
 * Caches dependencies
 * Faster than npm due to parallel operations
