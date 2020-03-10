@@ -30,14 +30,14 @@
 
 ### HTTP
 
-1. Spring Boot over servlet container (classic)
+1. [Spring Boot over servlet container (classic)](https://spring.io/projects/spring-boot)
     * Классика: RestController'ы, thread and connection per request model. Потоки большую часть времени спят
     * просто, проверено временем
     * из коробки есть многое: DI, FasterXML Serialization/Deserialization
     * Spring Data
     * скучно
     * не очень модно в эпоху неблокирующих технологий
-2. Spring Boot Webflux
+2. [Spring Boot Webflux](https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html)
     * [Functional endpoints](https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html#webflux-fn)
     * [Reactor Netty](https://projectreactor.io/docs/netty/release/reference/index.html)
     * Все плюсы предыдущего варианта
@@ -76,7 +76,7 @@
 
 Предварительно, будет что-то реляционное, потому что кажется, что предметная область вполне ложится на реляционную модель.
 
-1. Postgres
+1. PostgreSQL
     * Почти все участники работали с ним
     * Активно используется в индустрии
     * Любые драйверы существуют
@@ -148,7 +148,7 @@
 * R2DBC
    * Spring Data
    * pool
-* Postgres
+* PostgreSQL
 * JSON
 * FasterXML Jackson
 * Gradle
