@@ -13,6 +13,19 @@
   * Для админа -- read-write права
   * Для остальных -- read-only права
 
+## Language
+
+### [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+* Interpreted (JIT-compiled) programming language
+* ECMAScript standard
+* The only scripting language for Web pages
+
+### [TypeScript](https://www.typescriptlang.org/)
+* __Typed__ superset of JavaScript that compiles to plain JavaScript
+
+### Summary
+The obvious choice in favor of a typed language - __TypeScript__.
+
 ## Frameworks
 
 ### [jQuery](https://github.com/jquery/jquery)
@@ -65,7 +78,7 @@
 * Faster than npm due to parallel operations
 
 ### Summary
-Let's use a nice and fancy package manager - Yarn.
+Let's use a nice and fancy package manager - __Yarn__.
 
 ## Build system
 
