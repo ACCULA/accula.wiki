@@ -1,6 +1,6 @@
-# Выбор стека технологий для фронтенда
+# Frontend Development Stack
 
-## Что нужно
+## What
 
 * Фронтенд фреймворк, который будет ходить к нашему серверу за данными по REST/gRPC/GraphQL, отображать их пользователю и позволять редактировать настройки
 * Данные:
@@ -13,7 +13,7 @@
   * Для админа -- read-write права
   * Для остальных -- read-only права
 
-## Фреймворки
+## Frameworks
 
 ### [jQuery](https://github.com/jquery/jquery)
 * Библиотека для манипуляции элементами DOM-дерева и организации запросов
@@ -44,13 +44,36 @@
 * В каком-то смысле собрал лучшее из Angular и React
 * Недостаточно популярен в сравнении с конкурентами
 
-### Вывод
+### Summary
 
 ![Google Trends](https://i.gyazo.com/29a7ba1e1cb05720f8a59e74f7d4d30b.png)
 
 На самом деле, можно выбрать любой фреймворк и реализовать UI на нем. Но, ввиду большей популярности, хорошему тулингу и предыдущему опыту работы, предлагается сделать выбор в пользу __React__.
 
-## Дополнительные библиотеки
+## Package manager
+
+### [npm](https://www.npmjs.com/)
+* More popular
+* Battle-tested
+* Had experience with npm
+
+### [Yarn](https://yarnpkg.com/)
+* Newer than npm
+* Fixes a lot of issues of npm
+* Easier to use
+* Caches dependencies
+* Faster than npm due to parallel operations
+
+### Summary
+Let's use a nice and fancy package manager - Yarn.
+
+## Build system
+
+### [webpack](https://webpack.js.org/)
+
+De-facto standard in the frontend world. 
+
+## Libraries
 
 ### Graph visualization
 * https://github.com/danielcaldas/react-d3-graph
