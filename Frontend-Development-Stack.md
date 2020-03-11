@@ -84,8 +84,13 @@ Let's use a nice and fancy package manager - __Yarn__.
 ## Build system
 
 ### [webpack](https://webpack.js.org/)
+* De-facto standard in the frontend world
 
-De-facto standard in the frontend world. 
+### [react-scripts](https://www.npmjs.com/package/react-scripts)
+* Preconfigured and hidden webpack + balel for React applications
+
+### Summary
+For React-based applications __react-scripts__ is more convenient and easier to use.
 
 ## Libraries
 
