@@ -32,11 +32,11 @@
 
 1. [Spring Boot over servlet container (classic)](https://spring.io/projects/spring-boot)
     * Classic: RestControllers, thread and connection per request model. Threads are idle most of the time
-    * simple and time-tested
+    * Simple and time-tested
     * Many things integrated: DI, FasterXML Serialization/Deserialization
     * Spring Data
-    * boring
-    * not so fashionable at non-blocking technologies era
+    * Boring
+    * Not so fashionable at non-blocking technologies era
 2. [Spring Boot Webflux](https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html)
     * [Functional endpoints](https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html#webflux-fn)
     * [Reactor Netty](https://projectreactor.io/docs/netty/release/reference/index.html)
@@ -46,7 +46,7 @@
     * At least 2 team members worked with that
     * Uses [Reactor](https://projectreactor.io/docs/core/release/reference/) - popular and helpful implementation of [Reactive Streams](https://www.reactive-streams.org/) specefication
     * Spring Data supports R2DBC
-    * declarative
+    * Declarative
     * May be complex little-bit?
 3. [Vert.x](https://vertx.io/docs/)
     * Interesting idea
@@ -54,7 +54,7 @@
     * Reactive driver for SQL
     * Callbacks
     * None of the team members worked with that
-    * Goes well with Kotlin coroutines. None of the team members has enough experience with kotlin
+    * Goes well with Kotlin coroutines. None of the team members has enough experience with Kotlin
     * Kotlin is not a standard in enterprise
 4. [Play framework](https://www.playframework.com/) with [Akka Streams](https://doc.akka.io/docs/akka/current/stream/index.html)
     * Cool so much!
@@ -81,22 +81,22 @@ It looks like we'll use something relational because it's suitable for our domai
     * Actively used in enterprise
     * Lots of drivers exist
 2. MySQL
-    * ± same
+    * ± Same
 
 ### Драйвер
 
 1. JDBC (classic)
-    * time-tested
-    * boring
-    * blocking
+    * Time-tested
+    * Boring
+    * Blocking
 2. ADBA
     * Looks like it's stillborn spec
 3. [R2DBC](https://r2dbc.io/)
     * Reactive Streams
     * Non-blocking
     * r2dbc-pool
-    * уже stable
-    * supported in Spring Data
+    * Stable
+    * Supported in Spring Data
 4. [Vert.x Reactive](https://vertx.io/docs/vertx-pg-client/java/)
     * Goes well with Vert.x
     * Technical preview stage
@@ -119,23 +119,23 @@ It looks like we'll use something relational because it's suitable for our domai
 2. GSON
     * Slower
 3. Protobuf
-    * unnecessarily for us
+    * Unnecessarily for us
 4. HTTP framework preinstalled solution
-    * One-nio has its own fast serialization. Low-level so much
+    * One-nio has its fast serialization. Low-level so much
 
 ## Build and dependency management system
 
 1. Maven
-    * declarative
-    * de-facto standard a few time ago
-    * spaghetti XML
+    * Declarative
+    * De-facto standard a few time ago
+    * Spaghetti XML
 2. Ant + Ivy
-    * it's already the last century
+    * It's already the last century
 3. Gradle
-    * declarative + imperative
-    * kotlin / groovy
-    * useful
-    * becomes increasingly popular
+    * Declarative + imperative
+    * Kotlin / Groovy
+    * Useful
+    * Becomes increasingly popular
 
 ## Summary
 
@@ -157,4 +157,4 @@ Because it's relevant, powerful, suited well to each other, declarative, laconic
 
 Traditional Spring Boot - is the nearest competitor, but it's too boring.
 
-Vert.x - is another interesting option, but none of team members worked with that and some of its interesting features are in technical preview stage
+Vert.x - is another interesting option, but none of the team members worked with that and some of its interesting features are in technical preview stage
