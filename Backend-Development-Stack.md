@@ -53,8 +53,8 @@
     * Non-blocking
     * Reactive driver for SQL
     * Callbacks
-    * Non of team members worked with that
-    * Goes well with Kotlin coroutines. Non of team members has enough experience with kotlin
+    * None of the team members worked with that
+    * Goes well with Kotlin coroutines. None of the team members has enough experience with kotlin
     * Kotlin is not a standard in enterprise
 4. [Play framework](https://www.playframework.com/) with [Akka Streams](https://doc.akka.io/docs/akka/current/stream/index.html)
     * Cool so much!
@@ -74,7 +74,7 @@
 
 ### Database
 
-Looks like we'll use something relational because it's suitable for our domain.
+It looks like we'll use something relational because it's suitable for our domain.
 
 1. PostgreSQL
     * Experience to work with
@@ -107,7 +107,7 @@ Looks like we'll use something relational because it's suitable for our domain.
 ### Data format
 
 1. JSON
-    * Let's just stop here. It's used everywhere. A de-facto standard in frontend world
+    * Let's just stop here. It's used everywhere. A de-facto standard in the frontend world
 2. XML
 3. Protobuf
 
@@ -121,7 +121,7 @@ Looks like we'll use something relational because it's suitable for our domain.
 3. Protobuf
     * unnecessarily for us
 4. HTTP framework preinstalled solution
-    * One-nio has it's own fast serialization. Low-level so much
+    * One-nio has its own fast serialization. Low-level so much
 
 ## Build and dependency management system
 
@@ -155,6 +155,6 @@ We should choose
 
 Because it's relevant, powerful, suited well to each other, declarative, laconic, team members worked with that. And it finally meets all our requirements.
 
-Traditional Spring Boot - is nearest competitor, but it's too boring.
+Traditional Spring Boot - is the nearest competitor, but it's too boring.
 
-Vert.x - is another interesting option, but non of team members worked with that and some of its interesting features are in technical preview stage
+Vert.x - is another interesting option, but none of team members worked with that and some of its interesting features are in technical preview stage
