@@ -10,9 +10,9 @@
 
     Naming:
 
-    `xy/#N/feature-short-description`, where x - first letter of first name, y - first letter of last name, N - issue number
+    `xy/#N-feature-short-description`, where x - first letter of first name, y - first letter of last name, N - issue number
 
-    e.g. `lt/#0/make-kernel-great-again` (Linus Torvalds, issue #0)
+    e.g. `lt/#0-make-kernel-great-again` (Linus Torvalds, issue #0)
 
 ### Pull requests
 
