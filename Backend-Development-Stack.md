@@ -1,147 +1,147 @@
-# Выбор стэка технологий для backend на Java
+# Backend Development Stack
 
-## Что нужно
+## What do we need
 
-### Обязательно
+### Required
 
-1. HTTP сервер (обработка клиентских запросов)
-2. HTTP клиент (запросы к сторонним сервисам, например, к Github)
-3. База данных
-4. Драйвер для базы данных
-5. Формат данных для взаимодействия с клиентом
-6. Сериализация/десериализация
-7. Система сборки проекта и управления зависимостями
+1. HTTP server (client requests handling)
+2. HTTP client (requests to 3rd party services like Github)
+3. Database
+4. Database driver
+5. Data format for client-server interconnection
+6. Serialization/Deserialization
+7. Build and dependency management system
 
-### Опционально
+### Optional
 
 1. Dependency Injection
-2. ORM (если выберем реляционную модель данных)
+2. ORM (if data model will be relational)
 
-## Требования
+## Requirements
 
-1. Актуальность (использование в "кровавом" энтерпрайзе)
-2. Отсутствие многословности (минимум boilerplate кода)
-3. Способность эффективно утилизировать железо
-4. Простота использования
-5. Наличие опыта работы хотя бы у части участников (желательно)
-6. Open-source + лицензия, позволяющая свободно использовать в рамках некоммерческого проекта
+1. Relevance (chosen technologies must be used in real enterprise applications)
+2. Less boilerplate
+3. An ability for effective CPU utilizing
+4. Simple usage
+5. Team members experience with chosen technologies
+6. Open-source + suitable licensing
 
-## Кандидаты
+## Candidates
 
 ### HTTP
 
 1. [Spring Boot over servlet container (classic)](https://spring.io/projects/spring-boot)
-    * Классика: RestController'ы, thread and connection per request model. Потоки большую часть времени спят
-    * просто, проверено временем
-    * из коробки есть многое: DI, FasterXML Serialization/Deserialization
+    * Classic: RestControllers, thread and connection per request model. Threads are idle most of the time
+    * simple and time-tested
+    * Many things integrated: DI, FasterXML Serialization/Deserialization
     * Spring Data
-    * скучно
-    * не очень модно в эпоху неблокирующих технологий
+    * boring
+    * not so fashionable at non-blocking technologies era
 2. [Spring Boot Webflux](https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html)
     * [Functional endpoints](https://docs.spring.io/spring/docs/current/spring-framework-reference/web-reactive.html#webflux-fn)
     * [Reactor Netty](https://projectreactor.io/docs/netty/release/reference/index.html)
-    * Все плюсы предыдущего варианта
-    * Реактивно
+    * All pros of previous one
+    * Reactive
     * Non-blocking
-    * Минимум 2 участника проекта работали с этим
-    * Использует [Reactor](https://projectreactor.io/docs/core/release/reference/) - популярную и удобную реализацию Reactive Streams
-    * Spring Data поддерживает R2DBC
-    * декларативно
-    * возможно сложновато?
+    * At least 2 team members worked with that
+    * Uses [Reactor](https://projectreactor.io/docs/core/release/reference/) - popular and helpful implementation of [Reactive Streams](https://www.reactive-streams.org/) specefication
+    * Spring Data supports R2DBC
+    * declarative
+    * May be complex little-bit?
 3. [Vert.x](https://vertx.io/docs/)
-    * Интересная идея
+    * Interesting idea
     * Non-blocking
-    * Есть реактивный драйвер для SQL
-    * Колбэки
-    * Абсолютно новая технология для всех участников команды
-    * Классно сочетается с Kotlin coroutines. Но опыта работы с колтином почти нет
-    * Kotlin далеко не стандарт в энтерпрайзе
+    * Reactive driver for SQL
+    * Callbacks
+    * Non of team members worked with that
+    * Goes well with Kotlin coroutines. Non of team members has enough experience with kotlin
+    * Kotlin is not a standard in enterprise
 4. [Play framework](https://www.playframework.com/) with [Akka Streams](https://doc.akka.io/docs/akka/current/stream/index.html)
-    * Очень круто
-    * Тоже куча интеграций с БД
-    * На Java очень многословно и неудобно
-    * Scala на приличном уровне владеет лишь 1 разработчик
-    * Сложно!
+    * Cool so much!
+    * Lot of DB integrations
+    * So much verbose and really painful in Java
+    * Only one team developer knows Scala well
+    * Extremely complex!
 5. [One-nio](https://github.com/odnoklassniki/one-nio)
-    * Очень быстро
-    * Есть сериализация
-    * Слишком низкоуровниево для нашего проекта. Придется много вещей делать самим
+    * Extremely fast
+    * Own fast serialization
+    * Too low-level for our project. Many things need to be written manually
 6. [Netty](https://netty.io/)
-    * По сути то же, что и one-nio
+    * In general same thing as one-nio
 7. [Reactor-Netty](https://projectreactor.io/docs/netty/release/reference/index.html)
-    * Добавлен Reactor, что облегчает вручную связать с R2DBC
-    * Все равно многое придется делать самим
+    * Netty plus Reactor, that makes easier to use R2DBC
+    * Anyway many things need to be written manually
 
-### БД
+### Database
 
-Предварительно, будет что-то реляционное, потому что кажется, что предметная область вполне ложится на реляционную модель.
+Looks like we'll use something relational because it's suitable for our domain.
 
 1. PostgreSQL
-    * Почти все участники работали с ним
-    * Активно используется в индустрии
-    * Любые драйверы существуют
+    * Experience to work with
+    * Actively used in enterprise
+    * Lots of drivers exist
 2. MySQL
-    * По функциональности +- то же самое
+    * ± same
 
 ### Драйвер
 
 1. JDBC (classic)
-    * Проверено временем
-    * скучно
+    * time-tested
+    * boring
     * blocking
 2. ADBA
-    * Уже не в моде
+    * Looks like it's stillborn spec
 3. [R2DBC](https://r2dbc.io/)
     * Reactive Streams
     * Non-blocking
     * r2dbc-pool
     * уже stable
-    * поддержано Spring Data
+    * supported in Spring Data
 4. [Vert.x Reactive](https://vertx.io/docs/vertx-pg-client/java/)
-    * Хорошо с Vert.x
-    * Пока preview
+    * Goes well with Vert.x
+    * Technical preview stage
 5. [Vert.x JDBC](https://vertx.io/docs/vertx-jdbc-client/java/)
     * Stable
     * JDBC =(
 
-### Формат данных
+### Data format
 
 1. JSON
-    * Наверное остановимся на этом. Повсеместно используется. На фронте вообще стандарт
+    * Let's just stop here. It's used everywhere. A de-facto standard in frontend world
 2. XML
 3. Protobuf
 
-### Сериализация/Десериализация
+### Serialization/Deserialization
 
 1. FasterXML Jackson
-    * По бэнчмаркам для JSON -- очень быстро
+    * According to benchmarks - it's very fast for JSON
     * Spring default
 2. GSON
-    * Медленнее
+    * Slower
 3. Protobuf
-    * Излишне для нас
+    * unnecessarily for us
 4. HTTP framework preinstalled solution
-    * в one-nio своя быстрая реализация. Но пока нет причин так глубоко закапываться
+    * One-nio has it's own fast serialization. Low-level so much
 
-## Система сборки проекта и управления зависимостями
+## Build and dependency management system
 
 1. Maven
-    * декларативно
-    * некогда стандарт де факто
-    * длинющий xml
+    * declarative
+    * de-facto standard a few time ago
+    * spaghetti XML
 2. Ant + Ivy
-    * прошлый век
+    * it's already the last century
 3. Gradle
-    * декларативно + императивно
+    * declarative + imperative
     * kotlin / groovy
-    * удобно
-    * становится все более популярным
+    * useful
+    * becomes increasingly popular
 
 ## Summary
 
-Надо выбирать
+We should choose
 
-* Java 14 (выходит уже в марте)
+* Java 14 (Is gonna be released 17 March)
 * Spring Boot Webflux over Reactor-Netty
     * Functional endpoints
 * Lombok
@@ -153,8 +153,8 @@
 * FasterXML Jackson
 * Gradle
 
-Потому что это актуально, производительно, идеально сочетается друг с другом, декларативно, немногословно, есть опыт работы с этим. Соответствует всем предъявляемым требованиям.
+Because it's relevant, powerful, suited well to each other, declarative, laconic, team members worked with that. And it finally meets all our requirements.
 
-Ближайший конкурент - традиционный Spring Boot, но это слишком скучно и уже не модно.
+Traditional Spring Boot - is nearest competitor, but it's too boring.
 
-Vert.x - интересный вариант, но с ним никто из команды не работал. Плюс некоторые современные фичи еще пока на стадии preview.
+Vert.x - is another interesting option, but non of team members worked with that and some of its interesting features are in technical preview stage
