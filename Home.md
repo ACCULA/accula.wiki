@@ -3,7 +3,7 @@
 * [[Source Data]]
 
 ## Development
-* [[Contributing guide]]
+* [[Contributing Guide]]
 * [[Backend Development Stack]]
 * [[Frontend Development Stack]]
 
