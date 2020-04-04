@@ -83,7 +83,7 @@ It looks like we'll use something relational because it's suitable for our domai
 2. MySQL
     * ± Same
 
-### Драйвер
+### DB Driver
 
 1. JDBC (classic)
     * Time-tested
