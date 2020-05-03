@@ -18,7 +18,7 @@
 ## GET /refreshToken
 
 * Requires Cookie `refresh_token={token}`
-* * Response:
+* Response:
     * 200 OK
     * ```
       {
