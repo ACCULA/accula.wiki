@@ -9,8 +9,7 @@
     * 200 OK
     * ```
       {
-          "accessToken": "token",
-          "expirationDateMillis": 1588512127972
+          "accessToken": "token"
       }
       ```
     * Http-Only Cookie `refresh_token={token}`
@@ -22,8 +21,7 @@
     * 200 OK
     * ```
       {
-          "accessToken": "newToken",
-          "expirationDateMillis": 1588512127972
+          "accessToken": "newToken"
       }
       ```
      * Http-Only Cookie `refresh_token={newToken}`
