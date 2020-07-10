@@ -71,7 +71,7 @@
 11. Добавление хука при создании проекта на бекенде - [PR](https://github.com/ACCULA/accula/pull/79/files)
 12. Фронтенд для диффа между 2-мя ПР - [PR](https://github.com/ACCULA/accula/pull/98/files)
 13. Написание Dockerfile и docker-compose.yml для развертывания приложения
-14. 18 commits 27,943 ++ (~15,000 ++ without `yarn.lock`) 7,467 -- (коммиты - это мерджи ПР со сквошем всех коммитов: добавлени/удаления относительно основной ветки)
+14. 18 commits | 27,943 ++ (~15,000 ++ without `yarn.lock`) | 7,467 -- (коммиты - это мерджи ПР со сквошем всех коммитов: добавлени/удаления относительно основной ветки)
 15. Затраченное время не отслеживалось, трудно оценить. Но много)
 
 ## Крылов Иван
@@ -103,7 +103,29 @@
 
 ## Ламтев Антон
 
-1. TODO
+1. Выбор технологического стека для бекенда - [Wiki](https://github.com/ACCULA/accula/wiki/Backend-Development-Stack)
+2. Создание базового Gradle + Spring Boot Webflux проекта - [PR](https://github.com/ACCULA/accula/pull/18/files)
+3. Настройка CI с прогоном тестов средствами GitHub Actions - [PR](https://github.com/ACCULA/accula/pull/20/files)
+4. Автоматизация подсчета покрытия кода тестами (JaCoCo, Codecov.io, GitHub actions) - [PR](https://github.com/ACCULA/accula/pull/25)
+5. Автоматизация статиеского анализа кода (codeclimate.io, pmd, sonar, checkstyle) - [PR](https://github.com/ACCULA/accula/pull/27)
+6. Авторизация и вход с помощью GitHub аккаунта (без пароля, OAuth2, JWT) - [PR1](https://github.com/ACCULA/accula/pull/36) [PR2](https://github.com/ACCULA/accula/pull/38)
+7. Реализация Http метода, возвращающего информацию о пользователе - [PR](https://github.com/ACCULA/accula/pull/41/files)
+8. Релизация CRUD для проектов - [PR](https://github.com/ACCULA/accula/pull/47/files)
+9. Подготовка бекенда к развертыванию - [PR](https://github.com/ACCULA/accula/pull/51/files)
+10. Реализация АПИ с пулл реквестами (все GET методы ходят за информацией об ПР на GitHub, в БД многое не сохраняется) - [PR](https://github.com/ACCULA/accula/pull/58/files)
+11. Обработчик GitHub веб-хука - [PR](https://github.com/ACCULA/accula/pull/63/files)
+12. Реализация метода для отдачи клонов из БД - [PR](https://github.com/ACCULA/accula/pull/68/files)
+13. Некоторые доработки и фиксы - [PR1](https://github.com/ACCULA/accula/pull/59) [PR2](https://github.com/ACCULA/accula/pull/66) [PR3](https://github.com/ACCULA/accula/pull/74) [PR4](https://github.com/ACCULA/accula/pull/78) [PR5](https://github.com/ACCULA/accula/pull/80) [PR6](https://github.com/ACCULA/accula/pull/93) [PR7](https://github.com/ACCULA/accula/pull/102)
+14. Полное переосмысление модели данных, нормализация БД, оптимизация количества запросов в БД, сохранение всей необходимой инофрмации в БД - [PR1](https://github.com/ACCULA/accula/pull/92) [PR2](https://github.com/ACCULA/accula/pull/94)
+15. Дифф между 2-мя ПР - [PR](https://github.com/ACCULA/accula/pull/96/files)
+16. Ускорение и оптимизация загрузчика кода - [PR1](https://github.com/ACCULA/accula/pull/101/files) [PR2](https://github.com/ACCULA/accula/pull/106)
+17. 26 commits | 8,726 ++ | 3,276 --
+18. Полистал книгу по Antlr4, разобрался более менее как разбивать java код на токены с помощью этой библиотеки
+19. Изучение предметной области обнаружения клонов в коде
+    * изучение СД Бор (Trie), Суффиксного дерева, Сжатого СД, алгоритма Укконена
+    * изучения принципа поиска клонов с помощью Сжатого СД
+    * Потратил на это пару-тройку вечеров (~ 10 часов)
+20. Затраченное время: много
 
 ## Ширяев Марк
 
