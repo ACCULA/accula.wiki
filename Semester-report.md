@@ -108,7 +108,7 @@
 3. Настройка CI с прогоном тестов средствами GitHub Actions - [PR](https://github.com/ACCULA/accula/pull/20/files)
 4. Автоматизация подсчета покрытия кода тестами (JaCoCo, Codecov.io, GitHub actions) - [PR](https://github.com/ACCULA/accula/pull/25)
 5. Автоматизация статиеского анализа кода (codeclimate.io, pmd, sonar, checkstyle) - [PR](https://github.com/ACCULA/accula/pull/27)
-6. Авторизация и вход с помощью GitHub аккаунта (без пароля, OAuth2, JWT) - [PR1](https://github.com/ACCULA/accula/pull/36) [PR2](https://github.com/ACCULA/accula/pull/38)
+6. Авторизация и вход с помощью GitHub аккаунта (без пароля, OAuth2, JWT, Elliptic curves signature) - [PR1](https://github.com/ACCULA/accula/pull/36) [PR2](https://github.com/ACCULA/accula/pull/38)
 7. Реализация Http метода, возвращающего информацию о пользователе - [PR](https://github.com/ACCULA/accula/pull/41/files)
 8. Релизация CRUD для проектов - [PR](https://github.com/ACCULA/accula/pull/47/files)
 9. Подготовка бекенда к развертыванию - [PR](https://github.com/ACCULA/accula/pull/51/files)
