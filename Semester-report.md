@@ -80,14 +80,14 @@
     * Чтение отечественных и иностранных публикаций
     * Обсуждение деталей с М.Х. Ахиным
     * Изучение СД "Суффиксное дерево", алгоритмов эффективного построения (алгоритм Укконена)
-2. Невлитая ветка с модулем простой токенизации кода на языке Java 8 - [Branch](https://github.com/ACCULA/accula/tree/ik/%2333-antlr-tokenization-module)
+2. Невлитая ветка с модулем простой токенизации кода на языке Java 8 (с помощью Antlr4) - [Branch](https://github.com/ACCULA/accula/tree/ik/%2333-antlr-tokenization-module)
     *  347 ++ | 1 --
 3. Невлитый [PR "Project creation based on GitHub repo"](https://github.com/ACCULA/accula/pull/45/files)
     * Создание проекта для репозитория
     * 342 ++ | 9 --
     * Не все замечания инспекций Code-climate исправлены
     * Функциональность реализована не полностью, были замечания по коду
-    * Не хватило опыта в Webflux и Reactor для доведения PR до _mergeable_ состояния за адекватное время, поэтому задача была отдана другому разработчику. Переключился на свою основную задачу - детектор клонов с помощью суффиксного дерева.
+    * Не хватило опыта в Webflux и Reactor для доведения PR до _mergeable_ состояния за адекватное время, поэтому задача была передана другому разработчику. Переключился на свою основную задачу - детектор клонов с помощью суффиксного дерева.
 4. Разработка клон детектора на основе суффиксного дерева
     * Изучение реализации сжатого суффиксного дерева А. Сухинина
     * Изучение реализации плагина для Intellij Idea А. Сухинина
@@ -136,14 +136,15 @@
     * чтение научных публикаций о CCD
     * изучение Индекса Жаккарда
     * изучение Суффиксного дерева (в том числе реализации А. Сухинина)
-4. Реализация утилиты-примера с клон-детектором на основе индекса Жаккарда - [PR](https://github.com/ACCULA/accula/pull/34)
+4. Рассмотрение Antlr4 для токенизации испходного кода
+5. Реализация утилиты-примера с клон-детектором на основе индекса Жаккарда - [PR](https://github.com/ACCULA/accula/pull/34)
     * Start file stream from all PR in the repository.
     * Parse it using ANTLR (Java grammar) and build AST.
     * Using the Jaccard index look for similarities in the AST nodes.
     * Calculate metrics.
     * 2244 ++ | 4 --
-5. Реализация полноценной токенизации кода на Java 9 (с анонимизацией) - [Branch](https://github.com/ACCULA/accula/commits/clone-detection-research)
+6. Реализация полноценной токенизации кода на Java 9 (с анонимизацией) - [Branch](https://github.com/ACCULA/accula/commits/clone-detection-research)
     * ~ 500 ++
-6. Интеграция токенизации в основное приложение - [Branch](https://github.com/ACCULA/accula/commits/ik-ms/%23104-clone-detector-based-on-suffix-tree)
+7. Интеграция токенизации в основное приложение - [Branch](https://github.com/ACCULA/accula/commits/ik-ms/%23104-clone-detector-based-on-suffix-tree)
     * ~ 200 ++
-7. Затраченное время: ~ 40 часов
+8. Затраченное время: ~ 40 часов
