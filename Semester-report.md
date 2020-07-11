@@ -132,8 +132,10 @@
 1. Формирование первоначальной модели данных - [Wiki](https://github.com/ACCULA/accula/wiki/Data-Model)
 2. Добавление Spring Security в проект с авторизацией через пароль (заглушка - захардкоженные пользователи) - [PR](https://github.com/ACCULA/accula/pull/21)
     * 155 ++ | 2 --
-3. Изучение предметной области Code Clone Detection
+3. Изучение предметной области Code Clone Detection (CCD)
+    * чтение научных публикаций о CCD
     * изучение Индекса Жаккарда
+    * изучение Суффиксного дерева (в том числе реализации А. Сухинина)
 4. Реализация утилиты-примера с клон-детектором на основе индекса Жаккарда - [PR](https://github.com/ACCULA/accula/pull/34)
     * Start file stream from all PR in the repository.
     * Parse it using ANTLR (Java grammar) and build AST.
@@ -144,4 +146,4 @@
     * ~ 500 ++
 6. Интеграция токенизации в основное приложение - [Branch](https://github.com/ACCULA/accula/commits/ik-ms/%23104-clone-detector-based-on-suffix-tree)
     * ~ 200 ++
-7. Затраченное время: ~ 40 часов (?)
+7. Затраченное время: ~ 40 часов
